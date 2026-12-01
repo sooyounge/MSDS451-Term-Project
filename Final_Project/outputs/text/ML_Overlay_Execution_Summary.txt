@@ -1,0 +1,18 @@
+MSDS 451 — ML Risk Overlay
+scikit-learn: 1.9.0 | XGBoost: 3.2.0
+Monthly training observations: 252
+Walk-forward predictions: 128
+Observed-price evaluation: 2016-01 through 2026-09
+
+Model metrics:
+              Model  Observations  PredictedEvents  ROC_AUC  Precision  Recall     F1  Brier
+Logistic Regression           128               13   0.5485     0.0769  0.0556 0.0645 0.2242
+            XGBoost           128               22   0.5429     0.1364  0.1667 0.1500 0.2083
+
+Portfolio metrics (percent columns are decimal fractions):
+         Strategy  Net CAGR  SPY CAGR  Annual Volatility   Sharpe  Max Drawdown    Alpha     Beta
+Momentum baseline  0.075054  0.149468           0.126505 0.635339     -0.260890 0.023080 0.369603
+ Logistic overlay  0.070855  0.149468           0.123341 0.616704     -0.278180 0.021921 0.349282
+  XGBoost overlay  0.072274  0.149468           0.121473 0.635209     -0.277328 0.025224 0.335043
+
+All ML overlay checks passed.

@@ -1,0 +1,33 @@
+MSDS 451 FINAL PROJECT — FUND VIABILITY SCENARIOS
+Supplementary modeling exercise; not investment or business advice.
+
+OBSERVED HISTORICAL BACKTEST (Checkpoint C / PA3)
+  Strategy after modeled costs, CAGR: 9.21%
+  SPY buy-and-hold, same period CAGR: 11.11%
+  Strategy annual volatility: 12.99%
+  Strategy maximum drawdown: -26.09%
+
+HYPOTHETICAL MARKET PATHS (160 Checkpoint C Monte Carlo scenarios)
+  Base 0.25% management fee, median investor CAGR: 5.01%
+  Base fee, share of paths beating SPY: 33.1%
+  2% management fee, median investor CAGR: 3.18%
+  2% management fee, share of paths beating SPY: 19.4%
+  These are conditional simulation frequencies, not forecast probabilities.
+
+FIRM CASH-FLOW HURDLE — ASSUMED, NOT OBSERVED OPERATING COSTS
+  Startup costs: $50k or $100k (course assignment illustration).
+  Annual overhead: $50k or $100k (hypothetical, for sensitivity only).
+  Startup capital recovered in five years, straight line (assumption).
+  AUM x annual management fee = overhead + startup/5.
+  Excludes variable operating costs, taxes, market moves and incentive fees.
+  Fee 0.25%: required AUM $24.0m to $48.0m
+  Fee 1.00%: required AUM $6.0m to $12.0m
+  Fee 2.00%: required AUM $3.0m to $6.0m
+
+RECOMMENDATION
+  Do not recommend launching a high-fee fund based on these results.
+  The tested strategy improves some risk metrics but underperformed
+  SPY on full-sample CAGR and most generated paths. Higher fees
+  further reduce investor returns. Treat it as a research prototype
+  pending independent validation, operating-cost quotes and client demand.
+  No outside capital was committed or marketed in this project.

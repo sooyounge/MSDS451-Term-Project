@@ -1,0 +1,40 @@
+MSDS 451 — Final Term Project
+GenAI Tools: ChatGPT
+
+Selected excerpts from the project conversation (not a full transcript).
+Unrelated conversations and personal information are omitted.
+
+1. Model design and evaluation
+Assistant:
+“Monte Carlo는 기존 Momentum 전략을 검증한 것이고, ML 비교는 실제 과거 데이터를 이용한 Walk-forward 백테스트야.”
+English translation: Monte Carlo evaluates the original momentum strategy; the ML comparison uses observed historical data in a walk-forward backtest.
+
+2. Feature engineering code (excerpt from assistant-provided implementation)
+# Target: SPY drops more than 3% during the following month.
+next_month_return = monthly["SPY"].shift(-1) / monthly["SPY"] - 1
+features["Target_Next_Month_Drop3pct"] = (
+    (next_month_return < -0.03)
+    .where(next_month_return.notna())
+)
+
+3. User execution feedback
+User:
+“`All Checkpoint C checks passed`  이거 떴어.”
+English translation: This message appeared.
+User:
+“TXT saved: True
+Validation passed: True
+
+이렇게 나왔어”
+English translation: This is the output I received.
+
+4. Interpretation and scope
+Assistant:
+“Both ML models slightly reduced volatility, but neither improved the original strategy's net CAGR or maximum drawdown. SPY achieved a 14.95% CAGR over the same evaluation period.”
+
+5. Documentation and editing preference
+User:
+“여기있어. 근데 만들어줄때 여기에 나와있는 설명글들을 불필요하게 많이는 붙이지 말아줘. 딱 필요한것들만 쓰고싶어. 부탁해”
+English translation: Please keep only necessary explanations and avoid adding unnecessary text.
+
+The report, executed notebooks, Python scripts and saved outputs accompany these excerpts.
